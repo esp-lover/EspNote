@@ -1,6 +1,6 @@
 # AI Defter
 
-ESP32-S3 Zero ve ST7789 ekranla yapılmış, **tamamen çevrimdışı** bir cep defteri. Notlar cihazın kendi flash belleğinde saklanır, internete ya da buluta hiçbir şey gönderilmez.
+ESP32-S3 Zero ve ST7789 ekranla yapılmış, **çevrimdışı** bir cep defteri. Notlar cihazın kendi flash belleğinde saklanır, internete ya da buluta hiçbir şey gönderilmez.
 
 ## Özellikler
 
