@@ -1,6 +1,6 @@
 // TFT_eSPI kutuphanesinin User_Setup.h dosyasi icin ornek ayar.
 // ESP32-S3 Zero + CS'siz ST7789 240x240 ekran.
-// Kutuphane klasorundeki User_Setup.h icerigini bununla degistirin.
+// Kutuphane klasorundeki User_Setup.h icerigini bununla degistirin..
 
 #define ST7789_DRIVER
 #define TFT_WIDTH  240
