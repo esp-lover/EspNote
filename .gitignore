@@ -1,0 +1,16 @@
+# Wi-Fi sifresi iceren yerel ayar dosyasi (repoya yuklenmez)
+ayar.h
+
+# Cihazdan veya testlerden kalan kisisel kayitlar
+defter*.txt
+sozluk.csv
+
+# Derleme ciktilari
+build/
+*.bin
+*.elf
+
+# Editor ve isletim sistemi dosyalari
+.vscode/
+.DS_Store
+Thumbs.db
